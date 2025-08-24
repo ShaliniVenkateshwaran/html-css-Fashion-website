@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luxe Rise Magazine - Fashion & Lifestyle</title>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="header-content">
+                <h1 class="logo">LUXE RISE</h1>
+                <p class="tagline">Elevating Style, Defining Luxury</p>
+                <nav>
+                    <ul>
+                        <li><a href="#fashion">Fashion</a></li>
+                        <li><a href="#beauty">Beauty</a></li>
+                        <li><a href="#lifestyle">Lifestyle</a></li>
+                        <li><a href="#culture">Culture</a></li>
+                        <li><a href="#travel">Travel</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+        <main>
+            <div class="content">
+                <article class="hero-article">
+                    <img src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?w=800&h=400&fit=crop&crop=center" alt="Luxury Fashion" class="hero-image">
+                    <div class="hero-content">
+                        <span class="category-tag">Featured</span>
+                        <h2 class="article-title">The New Era of Sustainable Luxury Fashion</h2>
+                        <p class="article-excerpt">
+                            Discover how leading fashion houses are revolutionizing the industry with eco-conscious practices without compromising on elegance and sophistication. From innovative materials to ethical production methods, luxury fashion is embracing sustainability like never before.
+                        </p>
+                        <a href="#" class="read-more">Read Full Article</a>
+                    </div>
+                </article>
+                <div class="articles-grid">
+                    <article class="article-card">
+                        <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=400&h=200&fit=crop&crop=center" alt="Beauty Trends" class="article-image">
+                        <div class="article-content">
+                            <span class="category-tag">Beauty</span>
+                            <h3 class="article-title">Winter Beauty Essentials</h3>
+                            <p class="article-excerpt">Essential skincare routines and makeup trends to keep you glowing through the colder months.</p>
+                            <a href="#" class="read-more">Read More</a>
+                        </div>
+                    </article>
+                    <article class="article-card">
+                        <img src="https://images.unsplash.com/photo-1571945153237-4929e783af4a?w=400&h=200&fit=crop&crop=center" alt="Interior Design" class="article-image">
+                        <div class="article-content">
+                            <span class="category-tag">Lifestyle</span>
+                            <h3 class="article-title">Luxe Interior Design Trends</h3>
+                            <p class="article-excerpt">Transform your living space with these sophisticated design elements that define modern luxury.</p>
+                            <a href="#" class="read-more">Read More</a>
+                        </div>
+                    </article>
+                    <article class="article-card">
+                        <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=400&h=200&fit=crop&crop=center" alt="Fine Dining" class="article-image">
+                        <div class="article-content">
+                            <span class="category-tag">Culture</span>
+                            <h3 class="article-title">The Art of Fine Dining</h3>
+                            <p class="article-excerpt">Explore the world's most exquisite restaurants and their innovative approach to culinary artistry.</p>
+                            <a href="#" class="read-more">Read More</a>
+                        </div>
+                    </article>
+                    <article class="article-card">
+                        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&h=200&fit=crop&crop=center" alt="Luxury Travel" class="article-image">
+                        <div class="article-content">
+                            <span class="category-tag">Travel</span>
+                            <h3 class="article-title">Exclusive Island Retreats</h3>
+                            <p class="article-excerpt">Discover the world's most private and luxurious island destinations for the ultimate escape.</p>
+                            <a href="#" class="read-more">Read More</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+            <aside>
+                <div class="sidebar-section">
+                    <h3>Meet Our Team</h3>
+                    <div class="author-bio">
+                        <h4>Ayan Lamba</h4>
+                        <p>Fashion editor and luxury lifestyle curator with over a decade of experience in high-end fashion journalism.</p>
+                    </div>
+                    <div class="author-bio">
+                        <h4>Keerthi M</h4>
+                        <p>Beauty and wellness expert, specializing in luxury skincare and cosmetic innovations.</p>
+                    </div>
+                    <div class="author-bio">
+                        <h4>Shalini V</h4>
+                        <p>Visual designer, print and web stylist. Together, they blend global fashion expertise with an eye for editorial elegance.</p>
+                    </div>
+                </div>
+                <div class="sidebar-section">
+                    <div class="newsletter">
+                        <h4>Sign Up for Luxe Updates</h4>
+                        <form>
+                            <input type="email" placeholder="Your email" required>
+                            <button type="submit">Subscribe</button>
+                        </form>
+                    </div>
+                </div>
+                <div class="sidebar-section">
+                    <div class="ads">
+                        <h4>Featured Luxury Shopping</h4>
+                        <div class="ad-item">
+                            <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=60&h=60&fit=crop&crop=center" alt="Designer Bag">
+                            <span>Shop New Season Gucci Totes</span>
+                        </div>
+                        <div class="ad-item">
+                            <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=60&h=60&fit=crop&crop=center" alt="Luxury Jewelry">
+                            <span>Exclusive Louis Vuitton Jewelry Line</span>
+                        </div>
+                        <div class="ad-item">
+                            <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?w=60&h=60&fit=crop&crop=center" alt="Prada Shoes">
+                            <span>Prada Arc Sneakers - Now Available</span>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+        </main>
+        <footer>
+            <div class="authors">
+                Designed & Curated by Ayan Lamba, Keerthi M, and Shalini V
+            </div>
+            <div class="social-links">
+                <a href="#" title="Instagram">📷</a>
+                <a href="#" title="Twitter">🐦</a>
+                <a href="#" title="Pinterest">📌</a>
+            </div>
+            <div class="copyright">
+                &copy; 2025 Luxe Rise Magazine. All rights reserved.
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
